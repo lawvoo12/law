@@ -8,45 +8,45 @@
 
 [[redirects]]
   from = "/uk"
-  to = "https://lawvoo-uk.vercel.app/uk"
+  to = "https://lawvoo.netlify.app/uk"
   status = 200
   force = true
 
 [[redirects]]
   from = "/uk/*"
-  to = "https://lawvoo-uk.vercel.app/uk/:splat"
+  to = "https://lawvoo.netlify.app/uk/:splat"
   status = 200
   force = true
 
 [[redirects]]
   from = "/uk-static/*"
-  to = "https://lawvoo-uk.vercel.app/uk-static/:splat"
+  to = "https://lawvoo.netlify.app/uk-static/:splat"
   status = 200
   force = true
 
   [[redirects]]
   from = "/ie"
-  to = "https://lawvoo-uk.vercel.app/ie"
+  to = "https://lawvoo.netlify.app/ie"
   status = 200
   force = true
 
 [[redirects]]
   from = "/ie/*"
-  to = "https://lawvoo-uk.vercel.app/ie/:splat"
+  to = "https://lawvoo.netlify.app/ie/:splat"
   status = 200
   force = true
 
-# Canada (/ca) — same Vercel app as /uk and /ie; its CSS/JS already come
+# Canada (/ca) — same app (lawvoo12/uk, hosted on Netlify) as /uk and /ie; its CSS/JS already come
 # through /uk-static/* above.
 [[redirects]]
   from = "/ca"
-  to = "https://lawvoo-uk.vercel.app/ca"
+  to = "https://lawvoo.netlify.app/ca"
   status = 200
   force = true
 
 [[redirects]]
   from = "/ca/*"
-  to = "https://lawvoo-uk.vercel.app/ca/:splat"
+  to = "https://lawvoo.netlify.app/ca/:splat"
   status = 200
   force = true
 
@@ -117,29 +117,29 @@
   status = 301
   force = true
 
-# United States (/us) — same Vercel app as /uk, /ie and /ca.
+# United States (/us) — same app (lawvoo12/uk, hosted on Netlify) as /uk, /ie and /ca.
 [[redirects]]
   from = "/us"
-  to = "https://lawvoo-uk.vercel.app/us"
+  to = "https://lawvoo.netlify.app/us"
   status = 200
   force = true
 
 [[redirects]]
   from = "/us/*"
-  to = "https://lawvoo-uk.vercel.app/us/:splat"
+  to = "https://lawvoo.netlify.app/us/:splat"
   status = 200
   force = true
 
-# New Zealand (/nz) — same Vercel app as /uk, /ie, /ca and /us.
+# New Zealand (/nz) — same app (lawvoo12/uk, hosted on Netlify) as /uk, /ie, /ca and /us.
 [[redirects]]
   from = "/nz"
-  to = "https://lawvoo-uk.vercel.app/nz"
+  to = "https://lawvoo.netlify.app/nz"
   status = 200
   force = true
 
 [[redirects]]
   from = "/nz/*"
-  to = "https://lawvoo-uk.vercel.app/nz/:splat"
+  to = "https://lawvoo.netlify.app/nz/:splat"
   status = 200
   force = true
 
