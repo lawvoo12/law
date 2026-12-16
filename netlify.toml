@@ -36,7 +36,7 @@
   status = 200
   force = true
 
-# Canada (/ca) — same Vercel app as /uk and /ie; its CSS/JS already come
+# Canada (/ca) — same app (lawvoo12/uk, hosted on Netlify) as /uk and /ie; its CSS/JS already come
 # through /uk-static/* above.
 [[redirects]]
   from = "/ca"
@@ -117,7 +117,7 @@
   status = 301
   force = true
 
-# United States (/us) — same Vercel app as /uk, /ie and /ca.
+# United States (/us) — same app (lawvoo12/uk, hosted on Netlify) as /uk, /ie and /ca.
 [[redirects]]
   from = "/us"
   to = "https://lawvoo.netlify.app/us"
@@ -130,7 +130,7 @@
   status = 200
   force = true
 
-# New Zealand (/nz) — same Vercel app as /uk, /ie, /ca and /us.
+# New Zealand (/nz) — same app (lawvoo12/uk, hosted on Netlify) as /uk, /ie, /ca and /us.
 [[redirects]]
   from = "/nz"
   to = "https://lawvoo.netlify.app/nz"
